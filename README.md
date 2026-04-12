@@ -29,7 +29,7 @@ We evaluate two primary workflows for multimodal webpage generation: the **Editi
 
 1.  **Set up environment**
 ```bash
-git clone https://github.com/zhijie-group/ProductWebGen.git
+git clone https://github.com/SJTU-DENG-Lab/ProductWebGen.git
 cd ProductWebGen
 conda create -n ProductWebGen python=3.10 -y
 conda activate ProductWebGen
@@ -50,6 +50,8 @@ The `ProductWebGen` environment is used for evaluation and inference with editin
 The following commands detail how to run inference for all baseline models and how to evaluate the results.
 
 **Benchmark download:** [ProductWebGen on Hugging Face](https://huggingface.co/datasets/lucky-lzh/ProductWebGen)
+
+**Fine-tuning dataset download:** [ProductWebGen-1K on Hugging Face](https://huggingface.co/datasets/lucky-lzh/ProductWebGen-1K)
 
 **Note:** Please replace `ProductWebGen_benchmark.json` with the correct benchmark JSON file path, `"your_model_path"` with the actual path to your downloaded model weights, and `"xxxx"` with your OpenRouter API key.
 
